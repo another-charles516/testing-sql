@@ -1,1 +1,7 @@
 zgrep -h 'errorcheck@from-internal:6\]' /var/log/asterisk/messages.log* | grep 'error code is' | awk -v map="$(for i in $(seq 0 29); do date -d "-$i day" '+%b %-d|%F'; done)" 'BEGIN{n=split(map,r,"\n");for(i=1;i<=n;i++){split(r[i],p,"|");ok[p[1]]=ok[p[2]]=p[2]}} {if($0~/^\[[0-9][0-9][0-9][0-9]-/)k=substr($0,2,10);else{split(substr($0,2),d," ");k=d[1]" "d[2]}} k in ok{c="none";if(match($0,/error code is [0-9]+/))c=substr($0,RSTART+14,RLENGTH-14);x[ok[k]" "c]++} END{for(i in x)print i,x[i]}' | sort -k1,1 -k2,2n
+
+
+zgrep -hE "^\[($(date '+%b %e')|$(date +%F)) " /var/log/asterisk/messages.log* | grep '@from-internal:' | awk -v dt="$(date +%F)" 'match($0,/\[C-[0-9a-fA-F]+\]/){id=substr($0,RSTART,RLENGTH);if(!(id in s)){s[id]=1;x["calls"]++}} /errorcheck@from-internal:6\]/ && /error code is/{c="none";if(match($0,/error code is [0-9]+/))c=substr($0,RSTART+14,RLENGTH-14);x[c]++} END{for(i in x)print dt,i,x[i]}' | sort -k2,2n
+ 
+grep -hE "^\[($(date '+%b %e')|$(date +%F)) " /var/log/asterisk/messages.log | grep '@from-internal:' | awk -v dt="$(date +%F)" 'match($0,/\[C-[0-9a-fA-F]+\]/){id=substr($0,RSTART,RLENGTH);if(!(id in s)){s[id]=1;x["calls"]++}} /errorcheck@from-internal:6\]/ && /error code is/{c="none";if(match($0,/error code is [0-9]+/))c=substr($0,RSTART+14,RLENGTH-14);x[c]++} END{for(i in x)print dt,i,x[i]}' | sort -k2,2n
+ 
