@@ -1,0 +1,3 @@
+CiTool --list-policies | Select-String -Context 0,6 '0283ac0f'
+
+Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\CI\Policy' -Name VerifiedAndReputablePolicyState
