@@ -1,8 +1,10 @@
-zgrep -h 'CALLERID(num)=9782066659' /var/log/asterisk/messages.log* | grep -o 'C-[0-9a-f]\{8\}' | sort -u | while read c; do
-  L=$(zgrep -h "\[$c\]" /var/log/asterisk/messages.log*)
-  T=$(echo "$L" | head -1 | grep -o '^\[[^]]*\]')
-  D=$(echo "$L" | grep -o '\[[0-9]*@incoming' | head -1 | sed 's/\[//; s/@.*//')
-  Z=$(echo "$L" | grep -oE 'Set\("[^"]*", "__ZULU=[^"]*"|"1\?Set\(__ZULU=[^)]*\)' | sed 's/.*__ZULU=//; s/[")]//g' | paste -sd'>')
-  X=$(echo "$L" | grep -o '@directdial:[0-9]*\] Dial("[^"]*", "[^,"]*' | sed 's/.*", "//' | paste -sd,)
-  echo "$T $c DID=$D ZULU=$Z DIRECTDIAL=${X:-none}"
+for f in /var/log/asterisk/messages.log*; do
+  zgrep -h 'CALLERID(num)=9782066659' "$f" | grep -o 'C-[0-9a-f]\{8\}' | sort -u | while read c; do
+    L=$(zgrep -h "\[$c\]" "$f")
+    T=$(echo "$L" | head -1 | grep -o '^\[[^]]*\]')
+    D=$(echo "$L" | grep -o '\[[0-9]*@incoming' | head -1 | sed 's/\[//; s/@.*//')
+    Z=$(echo "$L" | grep -oE 'Set\("[^"]*", "__ZULU=[^"]*"|"1\?Set\(__ZULU=[^)]*\)' | sed 's/.*__ZULU=//; s/[")]//g' | paste -sd'>')
+    X=$(echo "$L" | grep -o '@directdial:[0-9]*\] Dial("[^"]*", "[^,"]*' | sed 's/.*", "//' | paste -sd,)
+    echo "$T $c DID=$D ZULU=$Z DIRECTDIAL=${X:-none}"
+  done
 done | grep -v 'DID=6514086236'
