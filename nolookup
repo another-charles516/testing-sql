@@ -1,0 +1,1 @@
+zgrep -h 'CALLERID(num)=9782066659' /var/log/asterisk/messages.log* | grep -o 'C-[0-9a-f]\{8\}' | sort -u | while read c; do zgrep -h "\[$c\].*@incoming:1\]" /var/log/asterisk/messages.log* | head -1 | sed -E 's/^\[([^]]+)\].*\[(C-[0-9a-f]+)\].*\[([^@]+)@incoming:1\].*/\1  \2  \3/'; done | grep -v 6514086236
