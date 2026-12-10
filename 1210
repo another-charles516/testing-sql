@@ -1,0 +1,23 @@
+[ClientName-lookup]
+; ClientName-lookup: if the caller ID (last 10 digits) is a client phone in dm.cltphon,
+; sets NOLOOKUP=1 and CALLERID(name) to the client name.
+; Listed callers skip Debtor-lookup in DLUTR and status-open and direct dial ZULU.
+
+exten = s,1,Set(NOLOOKUP=0)
+ same => n,Set(LOCAL(CID)=${CALLERID(num):-10})
+ same => n,Set(LOCAL(CLTNAME)=${ODBC_LOOKUP-CLIENTNAME(${CID})})
+ same => n,GotoIf($[${LEN(${CLTNAME})} = 0]?done)
+ same => n,Set(NOLOOKUP=1)
+ same => n,Set(CALLERID(name)=${CLTNAME})
+ same => n(done),Return()
+
+
+
+ [LOOKUP-CLIENTNAME]
+dsn = Debtmaster-connection
+readsql = select top 1 coalesce(clt.name, clt.clt_id) from dm.cltphon join dm.clt on clt.clt_id = cltphon.clt_id where cltphon.phone = '${ARG1}' order by clt.clt_id;
+
+
+asterisk -rx 'module reload func_odbc.so'
+
+asterisk -rx 'odbc read LOOKUP-CLIENTNAME <client phone> exec'
