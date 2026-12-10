@@ -21,3 +21,7 @@ readsql = select top 1 coalesce(clt.name, clt.clt_id) from dm.cltphon join dm.cl
 asterisk -rx 'module reload func_odbc.so'
 
 asterisk -rx 'odbc read LOOKUP-CLIENTNAME <client phone> exec'
+
+
+
+select d.debtor_id, d.status_code as dbtr_status_code, count(*) as debts_in_126 from dm.dbtr d join dm.debt t on t.primary_debtor_id = d.debtor_id where t.status_code = '126' and d.status_code <> '126' group by d.debtor_id, d.status_code order by d.status_code, d.debtor_id
