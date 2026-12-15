@@ -1,0 +1,746 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\charlesmccosh> ssh superct@10.115.20.139
+********************************************************************
+*                                                                  *
+* This system is for the use of authorized users only.  Usage of   *
+* this system may be monitored and recorded by system personnel.   *
+*                                                                  *
+* Anyone using this system expressly consents to such monitoring   *
+* and is advised that if such monitoring reveals possible          *
+* evidence of criminal activity, system personnel may provide the  *
+* evidence from such monitoring to law enforcement officials.      *
+*                                                                  *
+********************************************************************
+superct@10.115.20.139's password:
+Welcome to Ubuntu 22.04.5 LTS (GNU/Linux 6.8.0-1077-azure x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Fri Dec 11 21:11:37 CST 2026
+
+  System load:  0.32                Processes:             197
+  Usage of /:   21.9% of 123.87GB   Users logged in:       1
+  Memory usage: 19%                 IPv4 address for eth0: 10.115.20.139
+  Swap usage:   0%
+
+
+Expanded Security Maintenance for Applications is enabled.
+
+48 updates can be applied immediately.
+7 of these updates are ESM Apps security updates.
+39 of these updates are standard security updates.
+To see these additional updates run: apt list --upgradable
+
+
+Last login: Mon Dec 14 14:52:43 2026 from 10.115.21.8
+superct@tvt-dm-ct:~$ showchannels | grep 1066
+superct@tvt-dm-ct:~$ showcontacts
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1009/sips:1009@96.3.86.179:64824;transport=TLS e30bd61efe Avail        32.296
+  Contact:  1010/sips:1010@68.47.41.95:63850;transport=TLS bda8f616ca Avail        31.458
+  Contact:  1012/sips:1012@75.73.37.237:54426;transport=TL 095946a191 Avail        26.688
+  Contact:  1016/sips:1016@24.143.32.72:53972;transport=TL 2ebd053819 Avail        34.325
+  Contact:  1017/sips:1017@50.80.69.29:53520;transport=TLS 52b1529407 Avail        41.613
+  Contact:  1018/sips:1018@75.201.178.101:51339;transport= e5d622eda4 Avail        57.773
+  Contact:  1020/sips:1020@67.4.132.156:50079;transport=TL 704a0c2f1d Avail        28.028
+  Contact:  1021/sips:1021@151.210.22.175:58069;transport= 6b2eabaab7 Avail        17.784
+  Contact:  1022/sips:1022@64.17.73.244:62860;transport=TL fe94b085e0 Avail        62.597
+  Contact:  1030/sips:1030@172.14.156.235:64347;transport= 512c7aa895 Avail        37.727
+  Contact:  1040/sips:1040@63.247.46.13:55600;transport=TL b80b6bf5d0 Avail        19.619
+  Contact:  1050/sips:1050@24.230.171.234:54733;transport= 103388c64e Avail        38.095
+  Contact:  1054/sips:1054@172.58.15.172:25234;transport=T 043326db43 Avail        55.763
+  Contact:  1056/sips:1056@24.131.142.43:51633;transport=T f2bdbb6032 Avail        30.713
+  Contact:  1059/sips:1059@24.230.53.151:59621;transport=T 01ed85afc9 Avail        39.042
+  Contact:  1102/sips:1102@63.231.128.153:52336;transport= 0cb3f4756e Avail        38.543
+  Contact:  1111/sips:1111@10.115.21.24:59680;transport=TL 21473185fa Avail         4.819
+  Contact:  1301/sips:1301@24.220.78.185:60594;transport=T 1b722ea0d8 Avail        27.157
+  Contact:  1304/sips:1304@73.94.25.24:63255;transport=TLS 5a68fe7670 Avail        27.855
+  Contact:  1306/sips:1306@70.100.3.224:61213;transport=TL d44800afc6 Avail        24.762
+  Contact:  1331/sips:1331@24.118.216.73:61701;transport=T 3dce62b119 Avail        35.871
+  Contact:  1441/sips:1441@140.186.253.8:60788;transport=T 1968eddea6 Avail        32.253
+  Contact:  1887/sips:1887@184.83.26.74:65202;transport=TL 8582cb23c8 Avail        45.934
+  Contact:  2233/sips:2233@75.72.111.38:56367;transport=TL 1fdacf6070 Avail        30.469
+  Contact:  2415/sips:2415@174.20.223.21:56731;transport=T 0f34fc35b3 Avail        27.706
+  Contact:  2796/sips:2796@96.3.85.81:60667;transport=TLS; 84bb06c047 Avail        32.736
+  Contact:  2952/sips:2952@184.83.168.196:62507;transport= 65e563c90c Avail        32.290
+  Contact:  2955/sips:2955@97.183.12.193:58710;transport=T efd15121e0 Avail        49.284
+  Contact:  3008/sips:3008@73.65.87.193:63996;transport=TL 7b8382f039 Avail        33.726
+  Contact:  3009/sips:3009@76.156.154.199:56221;transport= 6675e57b23 Avail        25.101
+  Contact:  3010/sips:3010@68.46.91.118:60060;transport=TL 072e81c420 Avail        34.845
+  Contact:  3011/sips:3011@208.178.245.138:13110;transport 28b9c0c0b1 Avail        35.175
+  Contact:  3013/sips:3013@10.115.21.16:53139;transport=TL 0b68031b59 Avail         5.314
+  Contact:  3019/sips:3019@76.156.254.64:58750;transport=T 31bc13913f Avail        24.632
+  Contact:  4455/sips:4455@97.116.125.149:57522;transport= 5bd23fb3d1 Avail        40.942
+  Contact:  6195/sips:6195@96.2.213.36:55667;transport=TLS b7494fe72a Avail        33.983
+  Contact:  6199/sips:6199@69.42.247.19:49792;transport=TL dd3d9de233 Avail        24.194
+  Contact:  6214/sips:6214@73.94.199.158:61177;transport=T 8cdc4d4853 Avail        34.924
+  Contact:  6223/sips:6223@208.107.154.58:55275;transport= bfa3228b8a Avail        41.951
+  Contact:  6224/sips:6224@209.205.134.164:52166;transport b7b2c50313 Avail        39.837
+  Contact:  6982/sips:6982@97.116.7.194:65343;transport=TL 50e2fad7be Avail        20.685
+  Contact:  6983/sips:6983@71.38.202.170:64244;transport=T 1daba5414a Avail        56.620
+  Contact:  6999/sips:6999@10.115.21.24:54378;transport=TL 7894922d06 Avail         5.359
+  Contact:  8218/sips:8218@24.111.255.47:60136;transport=T c74cf93a4d Avail        21.580
+  Contact:  9521/sips:9521@129.222.46.41:27445;transport=T ab20551038 Avail        39.671
+  Contact:  9522/sips:9522@97.183.11.229:61482;transport=T 97497c3e84 Avail        46.291
+  Contact:  9523/sips:9523@75.73.180.167:53713;transport=T a93a34e41f Avail        32.592
+  Contact:  9865/sips:9865@65.128.125.218:54830;transport= 8c28f6d9c3 Avail        37.288
+  Contact:  SipService1/sip:208.64.4.44:5060               cb4e459fea Avail        69.124
+  Contact:  SipService2/sip:65.248.16.44:5060              bfc98bc534 Avail        54.175
+  Contact:  SipService3/sip:65.248.16.43:5060              4f12aafef9 Avail        37.462
+  Contact:  SipService4/sip:208.64.4.26:5060               0dbeedc123 Avail        75.407
+
+Objects found: 52
+
+Asterisk ending (0).
+superct@tvt-dm-ct:~$ grep 1066 /var/log/asterisk/messages.log
+[Dec 15 08:01:20] VERBOSE[1241997] res_srtp.c: SRTCP unprotect failed on SSRC 1066687084 because of unable to perform desired validation
+[Dec 15 08:01:21] VERBOSE[1241997][C-00005ab1] res_srtp.c: SRTCP unprotect failed on SSRC 1066687084 because of unable to perform desired validation
+[Dec 15 08:03:36] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-record-call:10] Set("PJSIP/SipService1-0000b48c", "__MIXMONITOR_FILENAME=20261215-080336-1797343416.71066") in new stack
+[Dec 15 08:03:36] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-record-call:11] Set("PJSIP/SipService1-0000b48c", "MASTER_CHANNEL(RECORD_FILENAME)=20261215-080336-1797343416.71066") in new stack
+[Dec 15 08:03:36] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-record-call:12] Set("PJSIP/SipService1-0000b48c", "__RECORD_NAME=20261215-080336-1797343416.71066") in new stack
+[Dec 15 08:03:36] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000b48c", "20261215-080336-1797343416.71066.wav,r(20261215-080336-1797343416.71066r.wav)t(20261215-080336-1797343416.7106t.wav),/etc/asterisk/recording 20261215-080336-1797343416.71066r.wav 20261215-080336-1797343416.71066t.wav 1649807") in new stack
+[Dec 15 08:04:07] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-update-recording:7] Set("PJSIP/1021-0000b489", "__RECORD_NAME=20261215-080336-1797343416.71066") in new stack
+[Dec 15 08:04:07] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-update-recording:8] Set("PJSIP/1021-0000b489", "__RECORD_NAME=20261215-080336-1797343416.71066.mp3") in new stack
+[Dec 15 08:04:07] VERBOSE[1242678][C-00005aca] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-080336-1797343416.71066r.wav 20261215-080336-1797343416.71066t.wav 1649807]
+[Dec 15 08:04:07] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/1021-0000b489", "RECORD_NAME = 20261215-080336-1797343416.71066.mp3 Entity_ID = 1649807 entity_type = D usrid=AMR ORIG_SRC = 1021 CTDEST = 2298967336 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 08:04:07") in new stack
+[Dec 15 08:04:07] VERBOSE[1242671][C-00005aca] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/1021-0000b489", "ODBC_CTRECORDING()=20261215-080336-1797343416.71066.mp3,1649807,D,AMR,1021,2298967336,\\2026\\12\\15\\,2026-12-15 08:04:07") in new stack
+[Dec 15 08:10:44] VERBOSE[14077][C-00005b16] res_srtp.c: SRTCP unprotect failed on SSRC 1066716169 because of unable to perform desired validation
+[Dec 15 08:10:44] VERBOSE[1246119][C-00005b16] res_srtp.c: SRTCP unprotect failed on SSRC 1066716169 because of unable to perform desired validation
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-outbound:6] Set("PJSIP/2955-0000b579", "__ENTITY=1781066^D^KMW") in new stack
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-outbound:7] Set("PJSIP/2955-0000b579", "CDR(userfield)=1781066^D^KMW") in new stack
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-outbound:8] Set("PJSIP/2955-0000b579", "__Entity_ID=1781066") in new stack
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/2955-0000b579", "__TOUCH_MONITOR=20261215-081406^1781066^D^KMW^2955^6784978670") in new stack
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/2955-0000b579", "echo "20261215-081406^1781066^D^KMW^2955^6784978670" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 08:14:06] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000b57a", "20261215-081406-1797344046.71412.wav,r(20261215-081406-1797344046.71412r.wav)t(20261215-081406-1797344046.71412t.wav),/etc/asterisk/recording 20261215-081406-1797344046.71412r.wav 20261215-081406-1797344046.71412t.wav 1781066") in new stack
+[Dec 15 08:14:58] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-update-recording:13] Set("PJSIP/2955-0000b579", "__ENTITY=1781066^D^KMW") in new stack
+[Dec 15 08:14:58] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-update-recording:15] Set("PJSIP/2955-0000b579", "__entity_id=1781066") in new stack
+[Dec 15 08:14:58] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-update-recording:16] Set("PJSIP/2955-0000b579", "CDR(userfield)=1781066^D^KMW") in new stack
+[Dec 15 08:14:58] VERBOSE[1247213][C-00005b41] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-081406-1797344046.71412r.wav 20261215-081406-1797344046.71412t.wav 1781066]
+[Dec 15 08:14:58] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/2955-0000b579", "RECORD_NAME = 20261215-081406-1797344046.71412.mp3 Entity_ID = 1781066 entity_type = D usrid=KMW ORIG_SRC = 2955 CTDEST = 6784978670 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 08:14:58") in new stack
+[Dec 15 08:14:58] VERBOSE[1247211][C-00005b41] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/2955-0000b579", "ODBC_CTRECORDING()=20261215-081406-1797344046.71412.mp3,1781066,D,KMW,2955,6784978670,\\2026\\12\\15\\,2026-12-15 08:14:58") in new stack
+[Dec 15 08:15:12] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-outbound:6] Set("PJSIP/2955-0000b596", "__ENTITY=1781066^D^KMW") in new stack
+[Dec 15 08:15:12] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-outbound:7] Set("PJSIP/2955-0000b596", "CDR(userfield)=1781066^D^KMW") in new stack
+[Dec 15 08:15:13] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-outbound:8] Set("PJSIP/2955-0000b596", "__Entity_ID=1781066") in new stack
+[Dec 15 08:15:13] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/2955-0000b596", "__TOUCH_MONITOR=20261215-081513^1781066^D^KMW^2955^2293097197") in new stack
+[Dec 15 08:15:13] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/2955-0000b596", "echo "20261215-081513^1781066^D^KMW^2955^2293097197" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 08:15:13] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000b597", "20261215-081513-1797344113.71441.wav,r(20261215-081513-1797344113.71441r.wav)t(20261215-081513-1797344113.71441t.wav),/etc/asterisk/recording 20261215-081513-1797344113.71441r.wav 20261215-081513-1797344113.71441t.wav 1781066") in new stack
+[Dec 15 08:15:37] VERBOSE[1247524][C-00005b50] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-081513-1797344113.71441r.wav 20261215-081513-1797344113.71441t.wav 1781066]
+[Dec 15 08:15:39] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-update-recording:13] Set("PJSIP/2955-0000b596", "__ENTITY=1781066^D^KMW") in new stack
+[Dec 15 08:15:39] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-update-recording:15] Set("PJSIP/2955-0000b596", "__entity_id=1781066") in new stack
+[Dec 15 08:15:39] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-update-recording:16] Set("PJSIP/2955-0000b596", "CDR(userfield)=1781066^D^KMW") in new stack
+[Dec 15 08:15:39] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/2955-0000b596", "RECORD_NAME = 20261215-081513-1797344113.71441.mp3 Entity_ID = 1781066 entity_type = D usrid=KMW ORIG_SRC = 2955 CTDEST = 2293097197 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 08:15:39") in new stack
+[Dec 15 08:15:39] VERBOSE[1247522][C-00005b50] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/2955-0000b596", "ODBC_CTRECORDING()=20261215-081513-1797344113.71441.mp3,1781066,D,KMW,2955,2293097197,\\2026\\12\\15\\,2026-12-15 08:15:39") in new stack
+[Dec 15 08:57:53] VERBOSE[14077][C-00005e2b] res_srtp.c: SRTCP unprotect failed on SSRC 1106679341 because of unable to perform desired validation
+[Dec 15 08:57:54] VERBOSE[1275616][C-00005e2b] res_srtp.c: SRTCP unprotect failed on SSRC 1106679341 because of unable to perform desired validation
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:1] Gosub("PJSIP/1013-0000be94", "sub-outbound,s,1(4106607973)") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-outbound:2] Set("PJSIP/1013-0000be94", "__CTDEST=4106607973") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-outbound:3] Gosub("PJSIP/1013-0000be94", "sub-blacklist,s,1,(4106607973,O)") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/1013-0000be94", "__TOUCH_MONITOR=20261215-092513^1770572^D^SRT^1013^4106607973") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-outbound:18] Set("PJSIP/1013-0000be94", "__CTCALLERID=4106607973") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/1013-0000be94", "echo "20261215-092513^1770572^D^SRT^1013^4106607973" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:2] Gosub("PJSIP/1013-0000be94", "TOLLFREE_CALLERIDNUM_SET,s,1") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:3] NoOp("PJSIP/1013-0000be94", " CALLERID NUM = 8772151620 ") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:4] Set("PJSIP/1013-0000be94", "CALLERID(name)=Triverity") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:5] Set("PJSIP/1013-0000be94", "CALLERID(all)=Triverity <8772151620>") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:6] Dial("PJSIP/1013-0000be94", "PJSIP/205384106607973@SipService1,,tTkKwWMgr(ring)b(sub-record-call^s^1(1013))") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-record-call:9] Set("PJSIP/SipService1-0000be96", "__CTSOURCE=814106607973") in new stack
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] app_stack.c: Spawn extension (incoming, 814106607973, 1) exited non-zero on 'PJSIP/SipService1-0000be96'
+[Dec 15 09:25:13] VERBOSE[1291267][C-00005fd6] app_dial.c: Called PJSIP/205384106607973@SipService1
+[Dec 15 09:25:15] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [814106607973@from-internal:7] Gosub("PJSIP/1013-0000be94", "errorcheck,1") in new stack
+[Dec 15 09:25:20] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-update-recording-out:5] Set("PJSIP/1013-0000be94", "__CTDEST=4106607973") in new stack
+[Dec 15 09:25:20] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-update-recording-out:6] Set("PJSIP/1013-0000be94", "__CTDEST=4106607973") in new stack
+[Dec 15 09:25:20] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/1013-0000be94", "RECORD_NAME = 20261215-092513-1797348313.74909.mp3 Entity_ID = 1770572 entity_type = D usrid=SRT ORIG_SRC = 1013 CTDEST = 4106607973 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 09:25:20") in new stack
+[Dec 15 09:25:20] VERBOSE[1291267][C-00005fd6] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/1013-0000be94", "ODBC_CTRECORDING()=20261215-092513-1797348313.74909.mp3,1770572,D,SRT,1013,4106607973,\\2026\\12\\15\\,2026-12-15 09:25:20") in new stack
+[Dec 15 10:05:03] VERBOSE[14077][C-00006244] res_srtp.c: SRTCP unprotect failed on SSRC 310665553 because of authentication failure
+[Dec 15 10:05:03] VERBOSE[1316317][C-00006244] res_srtp.c: SRTCP unprotect failed on SSRC 310665553 because of unable to perform desired validation
+[Dec 15 10:05:31] VERBOSE[1316317][C-00006244] res_srtp.c: SRTCP unprotect failed on SSRC 310665553 because of authentication failure
+[Dec 15 10:41:10] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-outbound:6] Set("PJSIP/1021-0000c7c9", "__ENTITY=1641066^D^AMR") in new stack
+[Dec 15 10:41:10] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-outbound:7] Set("PJSIP/1021-0000c7c9", "CDR(userfield)=1641066^D^AMR") in new stack
+[Dec 15 10:41:11] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-outbound:8] Set("PJSIP/1021-0000c7c9", "__Entity_ID=1641066") in new stack
+[Dec 15 10:41:11] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/1021-0000c7c9", "__TOUCH_MONITOR=20261215-104111^1641066^D^AMR^1021^5077794607") in new stack
+[Dec 15 10:41:11] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/1021-0000c7c9", "echo "20261215-104111^1641066^D^AMR^1021^5077794607" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 10:41:11] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000c7ca", "20261215-104111-1797352871.78603.wav,r(20261215-104111-1797352871.78603r.wav)t(20261215-104111-1797352871.78603t.wav),/etc/asterisk/recording 20261215-104111-1797352871.78603r.wav 20261215-104111-1797352871.78603t.wav 1641066") in new stack
+[Dec 15 10:42:09] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-update-recording:13] Set("PJSIP/1021-0000c7c9", "__ENTITY=1641066^D^AMR") in new stack
+[Dec 15 10:42:09] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-update-recording:15] Set("PJSIP/1021-0000c7c9", "__entity_id=1641066") in new stack
+[Dec 15 10:42:09] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-update-recording:16] Set("PJSIP/1021-0000c7c9", "CDR(userfield)=1641066^D^AMR") in new stack
+[Dec 15 10:42:09] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/1021-0000c7c9", "RECORD_NAME = 20261215-104111-1797352871.78603.mp3 Entity_ID = 1641066 entity_type = D usrid=AMR ORIG_SRC = 1021 CTDEST = 5077794607 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 10:42:09") in new stack
+[Dec 15 10:42:09] VERBOSE[1338510][C-0000646d] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/1021-0000c7c9", "ODBC_CTRECORDING()=20261215-104111-1797352871.78603.mp3,1641066,D,AMR,1021,5077794607,\\2026\\12\\15\\,2026-12-15 10:42:09") in new stack
+[Dec 15 10:42:09] VERBOSE[1338512][C-0000646d] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-104111-1797352871.78603r.wav 20261215-104111-1797352871.78603t.wav 1641066]
+[Dec 15 10:59:51] VERBOSE[14077][C-000065aa] res_srtp.c: SRTCP unprotect failed on SSRC 1106611948 because of unable to perform desired validation
+[Dec 15 10:59:52] VERBOSE[1350726][C-000065aa] res_srtp.c: SRTCP unprotect failed on SSRC 1106611948 because of unable to perform desired validation
+[Dec 15 11:06:03] VERBOSE[22689] res_rtp_asterisk.c: 0x7228283305f0 -- Strict RTP learning after remote address set to: 65.248.16.84:10666
+[Dec 15 11:06:03] VERBOSE[1355007][C-0000660a] res_rtp_asterisk.c: 0x7228283305f0 -- Strict RTP switching to RTP target address 65.248.16.84:10666 as source
+[Dec 15 11:06:08] VERBOSE[1355007][C-0000660a] res_rtp_asterisk.c: 0x7228283305f0 -- Strict RTP learning complete - Locking on source address 65.248.16.84:10666
+[Dec 15 11:14:32] VERBOSE[16637] res_rtp_asterisk.c: 0x7228444442a0 -- Strict RTP learning after remote address set to: 208.64.4.85:10660
+[Dec 15 11:14:32] VERBOSE[1359468][C-0000668a] res_rtp_asterisk.c: 0x7228444442a0 -- Strict RTP switching to RTP target address 208.64.4.85:10660 as source
+Via: SIP/2.0/TLS 52.252.131.0:5061;rport;branch=z9hG4bKPj61066100-c93d-48d7-a4c7-45d82a0552ed;alias
+Via: SIP/2.0/TLS 52.252.131.0:5061;rport=5061;branch=z9hG4bKPj61066100-c93d-48d7-a4c7-45d82a0552ed;alias
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-outbound:6] Set("PJSIP/3013-0000cd86", "__ENTITY=1851066^D^MWR") in new stack
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-outbound:7] Set("PJSIP/3013-0000cd86", "CDR(userfield)=1851066^D^MWR") in new stack
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-outbound:8] Set("PJSIP/3013-0000cd86", "__Entity_ID=1851066") in new stack
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/3013-0000cd86", "__TOUCH_MONITOR=20261215-112637^1851066^D^MWR^3013^6232339906") in new stack
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/3013-0000cd86", "echo "20261215-112637^1851066^D^MWR^3013^6232339906" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 11:26:37] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000cd87", "20261215-112637-1797355597.80849.wav,r(20261215-112637-1797355597.80849r.wav)t(20261215-112637-1797355597.80849t.wav),/etc/asterisk/recording 20261215-112637-1797355597.80849r.wav 20261215-112637-1797355597.80849t.wav 1851066") in new stack
+[Dec 15 11:27:02] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-update-recording:13] Set("PJSIP/3013-0000cd86", "__ENTITY=1851066^D^MWR") in new stack
+[Dec 15 11:27:02] VERBOSE[1367709][C-0000674c] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-112637-1797355597.80849r.wav 20261215-112637-1797355597.80849t.wav 1851066]
+[Dec 15 11:27:02] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-update-recording:15] Set("PJSIP/3013-0000cd86", "__entity_id=1851066") in new stack
+[Dec 15 11:27:02] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-update-recording:16] Set("PJSIP/3013-0000cd86", "CDR(userfield)=1851066^D^MWR") in new stack
+[Dec 15 11:27:02] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/3013-0000cd86", "RECORD_NAME = 20261215-112637-1797355597.80849.mp3 Entity_ID = 1851066 entity_type = D usrid=MWR ORIG_SRC = 3013 CTDEST = 6232339906 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 11:27:02") in new stack
+[Dec 15 11:27:02] VERBOSE[1367700][C-0000674c] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/3013-0000cd86", "ODBC_CTRECORDING()=20261215-112637-1797355597.80849.mp3,1851066,D,MWR,3013,6232339906,\\2026\\12\\15\\,2026-12-15 11:27:02") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-outbound:6] Set("PJSIP/3013-0000cdb5", "__ENTITY=1851066^D^MWR") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-outbound:7] Set("PJSIP/3013-0000cdb5", "CDR(userfield)=1851066^D^MWR") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-outbound:8] Set("PJSIP/3013-0000cdb5", "__Entity_ID=1851066") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-outbound:17] Set("PJSIP/3013-0000cdb5", "__TOUCH_MONITOR=20261215-112819^1851066^D^MWR^3013^4806478214") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-outbound:19] System("PJSIP/3013-0000cdb5", "echo "20261215-112819^1851066^D^MWR^3013^4806478214" >> /var/log/asterisk/outboundcalls") in new stack
+[Dec 15 11:28:19] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-record-call:16] MixMonitor("PJSIP/SipService1-0000cdb7", "20261215-112819-1797355699.80897.wav,r(20261215-112819-1797355699.80897r.wav)t(20261215-112819-1797355699.80897t.wav),/etc/asterisk/recording 20261215-112819-1797355699.80897r.wav 20261215-112819-1797355699.80897t.wav 1851066") in new stack
+[Dec 15 11:28:25] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-update-recording:13] Set("PJSIP/3013-0000cdb5", "__ENTITY=1851066^D^MWR") in new stack
+[Dec 15 11:28:25] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-update-recording:15] Set("PJSIP/3013-0000cdb5", "__entity_id=1851066") in new stack
+[Dec 15 11:28:25] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-update-recording:16] Set("PJSIP/3013-0000cdb5", "CDR(userfield)=1851066^D^MWR") in new stack
+[Dec 15 11:28:25] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-save-recording-record:1] NoOp("PJSIP/3013-0000cdb5", "RECORD_NAME = 20261215-112819-1797355699.80897.mp3 Entity_ID = 1851066 entity_type = D usrid=MWR ORIG_SRC = 3013 CTDEST = 4806478214 RECPATH = \\2026\\12\\15\\ RECEND = 2026-12-15 11:28:25") in new stack
+[Dec 15 11:28:25] VERBOSE[1368257][C-00006763] pbx.c: Executing [s@sub-save-recording-record:3] Set("PJSIP/3013-0000cdb5", "ODBC_CTRECORDING()=20261215-112819-1797355699.80897.mp3,1851066,D,MWR,3013,4806478214,\\2026\\12\\15\\,2026-12-15 11:28:25") in new stack
+[Dec 15 11:28:25] VERBOSE[1368262][C-00006763] app_mixmonitor.c: Executing [/etc/asterisk/recording 20261215-112819-1797355699.80897r.wav 20261215-112819-1797355699.80897t.wav 1851066]
+Via: SIP/2.0/TLS 52.252.131.0:5061;rport;branch=z9hG4bKPj537015c7-3f32-48b0-9b8c-77f2c1066833;alias
+Via: SIP/2.0/TLS 52.252.131.0:5061;rport=5061;branch=z9hG4bKPj537015c7-3f32-48b0-9b8c-77f2c1066833;alias
+[Dec 15 12:03:01] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@from-internal:1] Set("PJSIP/1111-0000d1b7", "__ZULU=1066") in new stack
+[Dec 15 12:03:01] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@from-internal:2] Goto("PJSIP/1111-0000d1b7", "INT,1") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [INT@from-internal:4] Set("PJSIP/1111-0000d1b7", "CDR(dnid)=1066") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [INT@from-internal:12] Set("PJSIP/1111-0000d1b7", "__CTDEST=1066") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [INT@from-internal:13] Gosub("PJSIP/1111-0000d1b7", "teams-xfer,1066,1") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@teams-xfer:1] Set("PJSIP/1111-0000d1b7", "LOCAL(ZULU)=1066") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@teams-xfer:2] Gosub("PJSIP/1111-0000d1b7", "zulu-lookup,s,1(1066)") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@teams-xfer:3] GotoIf("PJSIP/1111-0000d1b7", "1?nomatch") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx_builtins.c: Goto (teams-xfer,1066,11)
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@teams-xfer:11] NoOp("PJSIP/1111-0000d1b7", "No Teams DID for 1066") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [1066@teams-xfer:12] Return("PJSIP/1111-0000d1b7", "") in new stack
+[Dec 15 12:03:02] VERBOSE[1388734][C-00006965] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/1111-0000d1b7", "VMBox,s,1(1066,u)") in new stack
+superct@tvt-dm-ct:~$ nano /etc/asterisk/extensions.conf
+superct@tvt-dm-ct:~$ showchannels | grep 6199
+superct@tvt-dm-ct:~$ showchannels | grep 1020
+superct@tvt-dm-ct:~$ showcontacts
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1009/sips:1009@96.3.86.179:64824;transport=TLS e30bd61efe Avail        49.932
+  Contact:  1010/sips:1010@68.47.41.95:63850;transport=TLS bda8f616ca Avail        58.680
+  Contact:  1016/sips:1016@24.143.32.72:53972;transport=TL 2ebd053819 Avail        41.858
+  Contact:  1017/sips:1017@50.80.69.29:53520;transport=TLS 52b1529407 Avail        40.584
+  Contact:  1018/sips:1018@75.201.178.101:51339;transport= e5d622eda4 Avail        46.188
+  Contact:  1020/sips:1020@67.4.132.156:50079;transport=TL 704a0c2f1d Avail        22.250
+  Contact:  1021/sips:1021@151.210.22.175:58069;transport= 6b2eabaab7 Avail        24.299
+  Contact:  1022/sips:1022@64.17.73.244:62860;transport=TL fe94b085e0 Avail        69.505
+  Contact:  1030/sips:1030@172.14.156.235:64347;transport= 512c7aa895 Avail        36.044
+  Contact:  1040/sips:1040@63.247.46.13:55600;transport=TL b80b6bf5d0 Avail        18.879
+  Contact:  1050/sips:1050@24.230.171.234:54733;transport= 103388c64e Avail        54.591
+  Contact:  1054/sips:1054@172.58.15.172:25234;transport=T 043326db43 Avail        67.265
+  Contact:  1056/sips:1056@24.131.142.43:51633;transport=T f2bdbb6032 Avail        42.230
+  Contact:  1059/sips:1059@24.230.53.151:59621;transport=T 01ed85afc9 Avail        36.250
+  Contact:  1102/sips:1102@63.231.128.153:52336;transport= 0cb3f4756e Avail        51.573
+  Contact:  1111/sips:1111@10.115.21.24:59680;transport=TL 21473185fa Avail        12.519
+  Contact:  1301/sips:1301@24.220.78.185:60594;transport=T 1b722ea0d8 Avail        39.495
+  Contact:  1304/sips:1304@73.94.25.24:63255;transport=TLS 5a68fe7670 Avail        53.692
+  Contact:  1306/sips:1306@70.100.3.224:61213;transport=TL d44800afc6 Avail        24.085
+  Contact:  1331/sips:1331@24.118.216.73:61701;transport=T 3dce62b119 Avail        33.136
+  Contact:  1441/sips:1441@140.186.253.8:60788;transport=T 1968eddea6 Avail        41.065
+  Contact:  1887/sips:1887@184.83.26.74:65202;transport=TL 8582cb23c8 Avail        43.235
+  Contact:  2233/sips:2233@75.72.111.38:56367;transport=TL 1fdacf6070 Avail        41.713
+  Contact:  2415/sips:2415@174.20.223.21:56731;transport=T 0f34fc35b3 Unavail         nan
+  Contact:  2796/sips:2796@96.3.85.81:60667;transport=TLS; 84bb06c047 Avail        73.233
+  Contact:  2952/sips:2952@184.83.168.196:62507;transport= 65e563c90c Avail        53.633
+  Contact:  2955/sips:2955@97.183.12.193:58710;transport=T efd15121e0 Avail        45.687
+  Contact:  3008/sips:3008@73.65.87.193:63996;transport=TL 7b8382f039 Avail        37.487
+  Contact:  3009/sips:3009@76.156.154.199:56221;transport= 6675e57b23 Avail        46.206
+  Contact:  3010/sips:3010@68.46.91.118:60060;transport=TL 072e81c420 Avail        32.341
+  Contact:  3011/sips:3011@208.178.245.138:13110;transport 28b9c0c0b1 Avail        33.904
+  Contact:  3013/sips:3013@10.115.21.16:53139;transport=TL 0b68031b59 Avail        21.036
+  Contact:  3019/sips:3019@76.156.254.64:58750;transport=T 31bc13913f Avail        41.978
+  Contact:  4455/sips:4455@97.116.125.149:57522;transport= 5bd23fb3d1 Avail        39.390
+  Contact:  6195/sips:6195@96.2.213.36:55667;transport=TLS b7494fe72a Avail        30.523
+  Contact:  6199/sips:6199@69.42.247.19:49792;transport=TL dd3d9de233 Avail        20.380
+  Contact:  6214/sips:6214@73.94.199.158:61177;transport=T 8cdc4d4853 Avail        27.224
+  Contact:  6223/sips:6223@208.107.154.58:55275;transport= bfa3228b8a Avail        49.537
+  Contact:  6224/sips:6224@209.205.134.164:52166;transport b7b2c50313 Avail        43.217
+  Contact:  6982/sips:6982@97.116.7.194:65343;transport=TL 50e2fad7be Avail        18.453
+  Contact:  6983/sips:6983@71.38.202.170:64244;transport=T 1daba5414a Avail        63.448
+  Contact:  6999/sips:6999@10.115.21.24:54378;transport=TL 7894922d06 Avail         4.506
+  Contact:  8218/sips:8218@24.111.255.47:60136;transport=T c74cf93a4d Avail        27.944
+  Contact:  9521/sips:9521@129.222.46.41:27445;transport=T ab20551038 Avail        50.848
+  Contact:  9522/sips:9522@97.183.11.229:61482;transport=T 97497c3e84 Avail        56.351
+  Contact:  9523/sips:9523@75.73.180.167:53713;transport=T a93a34e41f Avail        33.978
+  Contact:  9865/sips:9865@65.128.125.218:54830;transport= 8c28f6d9c3 Avail        36.699
+  Contact:  SipService1/sip:208.64.4.44:5060               cb4e459fea Avail        61.296
+  Contact:  SipService2/sip:65.248.16.44:5060              bfc98bc534 Avail        46.046
+  Contact:  SipService3/sip:65.248.16.43:5060              4f12aafef9 Avail        27.101
+  Contact:  SipService4/sip:208.64.4.26:5060               0dbeedc123 Avail        63.021
+
+Objects found: 51
+
+Asterisk ending (0).
+superct@tvt-dm-ct:~$ zgrep 1020 /var/log/asterisk/messages.log* | grep -i 'voice\|vmb'
+/var/log/asterisk/messages.log:[Dec 15 12:07:09] VERBOSE[1390506][C-0000698c] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/1111-0000d203", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log:[Dec 15 12:07:09] VERBOSE[1390506][C-0000698c] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/1111-0000d203", "1020@default,u") in new stack
+/var/log/asterisk/messages.log:[Dec 15 12:07:09] VERBOSE[1390506][C-0000698c] file.c: <PJSIP/1111-0000d203> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+grep: /var/log/asterisk/messages.log-2026-02-26.gz: binary file matches
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:02] VERBOSE[210208] config.c: Binding voicemail.conf to odbc/Postgresql-connection/ast_config
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:02] VERBOSE[210208] config.c: Binding voicemail to odbc/Postgresql-connection/voicemail
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:03] VERBOSE[210208] loader.c: Reloading module 'app_voicemail.so' (Comedian Mail (Voicemail System))
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:03] VERBOSE[210208] loader.c: Reloading module 'app_minivm.so' (Mini VoiceMail (A minimal Voicemail e-mail System))
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:03] VERBOSE[210208] pbx_variables.c: Setting global variable 'GenVoicemailBox' to '1111'
+/var/log/asterisk/messages.log-2026-03-11.gz:[Mar 10 22:25:03] VERBOSE[210208] pbx_variables.c: Setting global variable 'OutsideVoicemailPin' to '1957'
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:14] VERBOSE[1020488][C-000002ce] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00000567", "0?Gosub(VMBox,s,1(1016,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:14] VERBOSE[1020488][C-000002ce] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00000567", "0?Gosub(VMBox,s,1(1016,u)):NoOp(No voicemail box for 1016@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:14] VERBOSE[1020488][C-000002ce] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00000567", "0?Gosub(VMBox,s,1(1016,u)):NoOp(No voicemail box for 1016@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:14] VERBOSE[1020488][C-000002ce] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00000567", "0?Gosub(VMBox,s,1(1016,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:14] VERBOSE[1020488][C-000002ce] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00000567", "0?Gosub(VMBox,s,1(1016,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:30] VERBOSE[1020488][C-000002ce] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService3-00000567", "VMBox,s,1(1016,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:30] VERBOSE[1020488][C-000002ce] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/SipService3-00000567", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:30] VERBOSE[1020488][C-000002ce] pbx_builtins.c: Goto (VMBox,default,1)
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:30] VERBOSE[1020488][C-000002ce] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00000567", "1016@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:30] VERBOSE[1020488][C-000002ce] file.c: <PJSIP/SipService3-00000567> Playing '/var/spool/asterisk/voicemail/default/1016/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:54] VERBOSE[1020488][C-000002ce] app_voicemail.c: Recording the message
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020488][C-000002ce] app_voicemail.c: Recording was 1 seconds long but needs to be at least 3 - abandoning
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020488][C-000002ce] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService3-00000567'
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020758][C-000002d3] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00000570", "0?Gosub(VMBox,s,1(1030,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020758][C-000002d3] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00000570", "0?Gosub(VMBox,s,1(1030,u)):NoOp(No voicemail box for 1030@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020758][C-000002d3] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00000570", "0?Gosub(VMBox,s,1(1030,u)):NoOp(No voicemail box for 1030@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020758][C-000002d3] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00000570", "0?Gosub(VMBox,s,1(1030,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:16:58] VERBOSE[1020758][C-000002d3] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00000570", "0?Gosub(VMBox,s,1(1030,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:14] VERBOSE[1020758][C-000002d3] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService3-00000570", "VMBox,s,1(1030,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:14] VERBOSE[1020758][C-000002d3] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/SipService3-00000570", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:14] VERBOSE[1020758][C-000002d3] pbx_builtins.c: Goto (VMBox,default,1)
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:14] VERBOSE[1020758][C-000002d3] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00000570", "1030@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:14] VERBOSE[1020758][C-000002d3] file.c: <PJSIP/SipService3-00000570> Playing '/var/spool/asterisk/voicemail/default/1030/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:39] VERBOSE[1020758][C-000002d3] app_voicemail.c: Recording the message
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:44] VERBOSE[1020874][C-000002d6] pbx.c: Executing [default@VmMain:1] VoiceMailMain("PJSIP/6199-00000575", "6199@default,") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:17:51] VERBOSE[1020874][C-000002d6] app_voicemail.c: Incorrect password '3647' for user '6199' (context = default)
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:35] VERBOSE[1020874][C-000002d6] file.c: <PJSIP/6199-00000575> Playing '/var/spool/asterisk/voicemail/default/6199/INBOX/msg0000.slin' (language 'en')
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:39] VERBOSE[1020758][C-000002d3] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService3-00000570'
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:52] VERBOSE[1020933][C-000002d9] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000057a", "0?Gosub(VMBox,s,1(3019,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:52] VERBOSE[1020933][C-000002d9] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000057a", "0?Gosub(VMBox,s,1(3019,u)):NoOp(No voicemail box for 3019@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:52] VERBOSE[1020933][C-000002d9] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000057a", "0?Gosub(VMBox,s,1(3019,u)):NoOp(No voicemail box for 3019@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:52] VERBOSE[1020933][C-000002d9] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000057a", "0?Gosub(VMBox,s,1(3019,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:18:52] VERBOSE[1020933][C-000002d9] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000057a", "0?Gosub(VMBox,s,1(3019,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:19:45] VERBOSE[1020874][C-000002d6] file.c: <PJSIP/6199-00000575> Playing '/var/spool/asterisk/voicemail/default/6199/INBOX/msg0000.slin' (language 'en')
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:06] VERBOSE[1020933][C-000002d9] pbx.c: Executing [s@QUEUE:9] ExecIf("PJSIP/SipService4-0000057a", "1?NoOp(No return ReturnVM set):Gosub(VMBox,s,1(,u))") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx.c: Executing [1@InQueueMenu:1] ExecIf("PJSIP/SipService4-0000057a", "1?Set(QVMBOX=3019):Set(QVMBOX=1111") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx.c: Executing [1@InQueueMenu:2] Gosub("PJSIP/SipService4-0000057a", "VMBox,s,1(3019,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/SipService4-0000057a", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx_builtins.c: Goto (VMBox,default,1)
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000057a", "3019@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] file.c: <PJSIP/SipService4-0000057a> Playing '/var/spool/asterisk/voicemail/default/3019/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 15:20:17] VERBOSE[1020933][C-000002d9] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService4-0000057a'
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:07:57] VERBOSE[1026592][C-00000343] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00000639", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:07:57] VERBOSE[1026592][C-00000343] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00000639", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:07:57] VERBOSE[1026592][C-00000343] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00000639", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:07:57] VERBOSE[1026592][C-00000343] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00000639", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:07:57] VERBOSE[1026592][C-00000343] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00000639", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:08:13] VERBOSE[1026592][C-00000343] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService3-00000639", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:08:13] VERBOSE[1026592][C-00000343] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00000639", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-19.gz:[Nov 18 16:08:13] VERBOSE[1026592][C-00000343] file.c: <PJSIP/SipService3-00000639> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:00] VERBOSE[1130611][C-000008db] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00001123", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:00] VERBOSE[1130611][C-000008db] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00001123", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:00] VERBOSE[1130611][C-000008db] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00001123", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:00] VERBOSE[1130611][C-000008db] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00001123", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:00] VERBOSE[1130611][C-000008db] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00001123", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:09] VERBOSE[1130611][C-000008db] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService3-00001123", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:09] VERBOSE[1130611][C-000008db] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00001123", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 10:58:09] VERBOSE[1130611][C-000008db] file.c: <PJSIP/SipService3-00001123> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:02:56] VERBOSE[1196113][C-00000ec9] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-00001d0e", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:02:56] VERBOSE[1196113][C-00000ec9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00001d0e", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:02:56] VERBOSE[1196113][C-00000ec9] file.c: <PJSIP/SipService3-00001d0e> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:30:59] VERBOSE[1211720][C-0000102f] pbx.c: Executing [INT@from-internal:14] GotoIf("PJSIP/1020-00001ff3", "0?:vmbox") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:30:59] VERBOSE[1211720][C-0000102f] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/1020-00001ff3", "VMBox,s,1(1013,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:30:59] VERBOSE[1211720][C-0000102f] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/1020-00001ff3", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:30:59] VERBOSE[1211720][C-0000102f] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/1020-00001ff3", "1013@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:30:59] VERBOSE[1211720][C-0000102f] file.c: <PJSIP/1020-00001ff3> Playing '/var/spool/asterisk/voicemail/default/1013/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-20.gz:[Nov 19 13:31:30] VERBOSE[1211720][C-0000102f] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/1020-00001ff3'
+/var/log/asterisk/messages.log-2026-11-21.gz:[Nov 20 12:42:08] VERBOSE[141978][C-00000ad8] pbx.c: Executing [default@VmMain:1] VoiceMailMain("PJSIP/1020-00001574", "1020@default,") in new stack
+/var/log/asterisk/messages.log-2026-11-21.gz:[Nov 20 12:42:20] VERBOSE[141978][C-00000ad8] app_voicemail.c: Incorrect password '' for user '1020' (context = default)
+/var/log/asterisk/messages.log-2026-11-21.gz:[Nov 20 12:42:32] VERBOSE[141978][C-00000ad8] app_voicemail.c: Incorrect password '' for user '1020' (context = default)
+/var/log/asterisk/messages.log-2026-11-21.gz:[Nov 20 12:42:45] VERBOSE[141978][C-00000ad8] app_voicemail.c: Incorrect password '' for user '1020' (context = default)
+/var/log/asterisk/messages.log-2026-11-21.gz:[Nov 20 12:42:51] VERBOSE[142144][C-00000ade] pbx.c: Executing [default@VmMain:1] VoiceMailMain("PJSIP/1020-0000157d", "1020@default,") in new stack
+/var/log/asterisk/messages.log-2026-11-24.gz:[Nov 23 15:08:14] VERBOSE[675974][C-000029a6] pbx.c: Executing [default@VmMain:1] VoiceMailMain("PJSIP/1020-0000529f", "1020@default,") in new stack
+/var/log/asterisk/messages.log-2026-11-24.gz:[Nov 23 15:08:42] VERBOSE[675974][C-000029a6] file.c: <PJSIP/1020-0000529f> Playing '/var/spool/asterisk/voicemail/default/1020/greet.tmp.slin' (language 'en')
+/var/log/asterisk/messages.log-2026-11-24.gz:[Nov 23 15:16:33] VERBOSE[680304][C-00002a07] pbx.c: Executing [default@VmMain:1] VoiceMailMain("PJSIP/1020-00005359", "1020@default,") in new stack
+/var/log/asterisk/messages.log-2026-11-24.gz:[Nov 23 15:16:43] VERBOSE[680304][C-00002a07] app_voicemail.c: Incorrect password '2010' for user '1020' (context = default)
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 09:38:13] VERBOSE[880624][C-00003983] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-00007217", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 09:38:13] VERBOSE[880624][C-00003983] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00007217", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 09:38:13] VERBOSE[880624][C-00003983] file.c: <PJSIP/SipService3-00007217> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:05:41] VERBOSE[1020618][C-00004621] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00008b9c", "0?Gosub(VMBox,s,1(9521,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:05:41] VERBOSE[1020618][C-00004621] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00008b9c", "0?Gosub(VMBox,s,1(9521,u)):NoOp(No voicemail box for 9521@default)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:05:41] VERBOSE[1020618][C-00004621] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00008b9c", "0?Gosub(VMBox,s,1(9521,u)):NoOp(No voicemail box for 9521@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:05:41] VERBOSE[1020618][C-00004621] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00008b9c", "0?Gosub(VMBox,s,1(9521,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:05:41] VERBOSE[1020618][C-00004621] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00008b9c", "0?Gosub(VMBox,s,1(9521,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:39:41] VERBOSE[1037297][C-0000477e] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-00008e66", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:39:41] VERBOSE[1037297][C-0000477e] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00008e66", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-25.gz:[Nov 24 14:39:41] VERBOSE[1037297][C-0000477e] file.c: <PJSIP/SipService3-00008e66> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-11-26.gz:[Nov 25 11:29:48] VERBOSE[1294851][C-000013b8] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-00002711", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-11-26.gz:[Nov 25 11:29:48] VERBOSE[1294851][C-000013b8] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00002711", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-11-26.gz:[Nov 25 11:29:48] VERBOSE[1294851][C-000013b8] file.c: <PJSIP/SipService3-00002711> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 12:00:21] VERBOSE[1871593][C-00002c83] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-0000573b", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 12:00:21] VERBOSE[1871593][C-00002c83] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-0000573b", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 12:00:21] VERBOSE[1871593][C-00002c83] file.c: <PJSIP/SipService3-0000573b> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 17:29:21] VERBOSE[2050389][C-00003d80] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-0000790c", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 17:29:21] VERBOSE[2050389][C-00003d80] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-0000790c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 17:29:21] VERBOSE[2050389][C-00003d80] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-0000790c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 17:29:21] VERBOSE[2050389][C-00003d80] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-0000790c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-01.gz:[Nov 30 17:29:21] VERBOSE[2050389][C-00003d80] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-0000790c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:40] VERBOSE[2165242][C-000044c6] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00008771", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:40] VERBOSE[2165242][C-000044c6] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00008771", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:40] VERBOSE[2165242][C-000044c6] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00008771", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:40] VERBOSE[2165242][C-000044c6] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00008771", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:40] VERBOSE[2165242][C-000044c6] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00008771", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:54] VERBOSE[2165242][C-000044c6] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00008771", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:54] VERBOSE[2165242][C-000044c6] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00008771", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 09:30:54] VERBOSE[2165242][C-000044c6] file.c: <PJSIP/SipService4-00008771> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 16:01:34] VERBOSE[2348316][C-0000555f] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-0000a8bb", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 16:01:34] VERBOSE[2348316][C-0000555f] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000a8bb", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-02.gz:[Dec  1 16:01:35] VERBOSE[2348316][C-0000555f] file.c: <PJSIP/SipService4-0000a8bb> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:18] VERBOSE[2515728][C-000060f9] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000bfb8", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:18] VERBOSE[2515728][C-000060f9] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000bfb8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:18] VERBOSE[2515728][C-000060f9] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000bfb8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:18] VERBOSE[2515728][C-000060f9] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000bfb8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:18] VERBOSE[2515728][C-000060f9] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000bfb8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:31] VERBOSE[2515728][C-000060f9] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-0000bfb8", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:31] VERBOSE[2515728][C-000060f9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000bfb8", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 10:36:31] VERBOSE[2515728][C-000060f9] file.c: <PJSIP/SipService4-0000bfb8> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 12:41:24] VERBOSE[2588120][C-000067e6] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-0000cdd2", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 12:41:24] VERBOSE[2588120][C-000067e6] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000cdd2", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 12:41:24] VERBOSE[2588120][C-000067e6] file.c: <PJSIP/SipService4-0000cdd2> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 15:17:50] VERBOSE[2676148][C-00007015] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-0000de5b", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 15:17:50] VERBOSE[2676148][C-00007015] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-0000de5b", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 15:17:50] VERBOSE[2676148][C-00007015] file.c: <PJSIP/SipService3-0000de5b> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:37] VERBOSE[2730744][C-0000757a] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000e90f", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:37] VERBOSE[2730744][C-0000757a] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000e90f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:37] VERBOSE[2730744][C-0000757a] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000e90f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:37] VERBOSE[2730744][C-0000757a] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000e90f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:37] VERBOSE[2730744][C-0000757a] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000e90f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:51] VERBOSE[2730744][C-0000757a] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-0000e90f", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:51] VERBOSE[2730744][C-0000757a] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000e90f", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-03.gz:[Dec  2 16:57:51] VERBOSE[2730744][C-0000757a] file.c: <PJSIP/SipService4-0000e90f> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 08:41:37] VERBOSE[2818747][C-000078c7] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000ef76", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 08:41:37] VERBOSE[2818747][C-000078c7] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000ef76", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 08:41:37] VERBOSE[2818747][C-000078c7] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000ef76", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 08:41:37] VERBOSE[2818747][C-000078c7] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000ef76", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 08:41:37] VERBOSE[2818747][C-000078c7] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000ef76", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:10] VERBOSE[2846367][C-00007b65] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000f4be", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:10] VERBOSE[2846367][C-00007b65] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000f4be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:10] VERBOSE[2846367][C-00007b65] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000f4be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:10] VERBOSE[2846367][C-00007b65] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000f4be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:10] VERBOSE[2846367][C-00007b65] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000f4be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:18] VERBOSE[2846367][C-00007b65] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-0000f4be", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:18] VERBOSE[2846367][C-00007b65] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000f4be", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 09:45:18] VERBOSE[2846367][C-00007b65] file.c: <PJSIP/SipService4-0000f4be> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:48:13] VERBOSE[2913469][C-00008203] pbx.c: Executing [INT@from-internal:14] GotoIf("PJSIP/SipService4-00010204", "0?:vmbox") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:48:13] VERBOSE[2913469][C-00008203] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00010204", "VMBox,s,1(1017,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:48:13] VERBOSE[2913469][C-00008203] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/SipService4-00010204", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:48:13] VERBOSE[2913469][C-00008203] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00010204", "1017@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:48:13] VERBOSE[2913469][C-00008203] file.c: <PJSIP/SipService4-00010204> Playing '/var/spool/asterisk/voicemail/default/1017/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 11:49:04] VERBOSE[2913469][C-00008203] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService4-00010204'
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 12:15:25] VERBOSE[2931031][C-000083ad] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0001055c", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 12:15:25] VERBOSE[2931031][C-000083ad] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0001055c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 12:15:25] VERBOSE[2931031][C-000083ad] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0001055c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 12:15:25] VERBOSE[2931031][C-000083ad] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0001055c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 12:15:25] VERBOSE[2931031][C-000083ad] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0001055c", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:28] VERBOSE[2987991][C-00008916] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00011033", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:28] VERBOSE[2987991][C-00008916] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00011033", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:28] VERBOSE[2987991][C-00008916] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00011033", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:28] VERBOSE[2987991][C-00008916] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00011033", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:28] VERBOSE[2987991][C-00008916] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00011033", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:37] VERBOSE[2987991][C-00008916] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00011033", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:37] VERBOSE[2987991][C-00008916] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00011033", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-04.gz:[Dec  3 14:00:37] VERBOSE[2987991][C-00008916] file.c: <PJSIP/SipService4-00011033> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:29:28] VERBOSE[3194165][C-00000459] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000897", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:29:28] VERBOSE[3194165][C-00000459] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000897", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:29:28] VERBOSE[3194165][C-00000459] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000897", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:29:28] VERBOSE[3194165][C-00000459] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000897", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:29:28] VERBOSE[3194165][C-00000459] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000897", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:30:18] VERBOSE[3194384][C-00000463] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000008ac", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:30:18] VERBOSE[3194384][C-00000463] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000008ac", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:30:18] VERBOSE[3194384][C-00000463] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000008ac", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:30:18] VERBOSE[3194384][C-00000463] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000008ac", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 09:30:18] VERBOSE[3194384][C-00000463] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000008ac", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:04:52] VERBOSE[3212468][C-00000610] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000c02", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:04:52] VERBOSE[3212468][C-00000610] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000c02", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:04:52] VERBOSE[3212468][C-00000610] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000c02", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:04:52] VERBOSE[3212468][C-00000610] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000c02", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:04:52] VERBOSE[3212468][C-00000610] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000c02", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:05:08] VERBOSE[3212468][C-00000610] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00000c02", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:05:08] VERBOSE[3212468][C-00000610] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00000c02", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:05:08] VERBOSE[3212468][C-00000610] file.c: <PJSIP/SipService4-00000c02> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:13:37] VERBOSE[3216596][C-0000066e] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000cbe", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:13:37] VERBOSE[3216596][C-0000066e] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000cbe", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:13:37] VERBOSE[3216596][C-0000066e] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000cbe", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:13:37] VERBOSE[3216596][C-0000066e] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000cbe", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 10:13:37] VERBOSE[3216596][C-0000066e] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000cbe", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 11:49:30] VERBOSE[3269676][C-00000b31] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00001675", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 11:49:30] VERBOSE[3269676][C-00000b31] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00001675", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 11:49:30] VERBOSE[3269676][C-00000b31] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00001675", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 11:49:30] VERBOSE[3269676][C-00000b31] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00001675", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 11:49:30] VERBOSE[3269676][C-00000b31] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00001675", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:16:51] VERBOSE[3304122][C-00000e7d] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00001cff", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:16:51] VERBOSE[3304122][C-00000e7d] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00001cff", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:16:51] VERBOSE[3304122][C-00000e7d] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00001cff", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:16:51] VERBOSE[3304122][C-00000e7d] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00001cff", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:16:52] VERBOSE[3304122][C-00000e7d] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00001cff", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:20:49] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00001d6d", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:20:49] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00001d6d", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:20:49] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00001d6d", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:20:49] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00001d6d", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:20:49] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00001d6d", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:21:03] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00001d6d", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:21:03] VERBOSE[3306328][C-00000eb5] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00001d6d", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:21:03] VERBOSE[3306328][C-00000eb5] file.c: <PJSIP/SipService4-00001d6d> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:48:57] VERBOSE[3321659][C-00000ff8] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000200a", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:48:57] VERBOSE[3321659][C-00000ff8] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000200a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:48:57] VERBOSE[3321659][C-00000ff8] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000200a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:48:57] VERBOSE[3321659][C-00000ff8] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000200a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 13:48:57] VERBOSE[3321659][C-00000ff8] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000200a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 14:40:49] VERBOSE[3347484][C-000011f1] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00002401", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 14:40:49] VERBOSE[3347484][C-000011f1] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00002401", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 14:40:49] VERBOSE[3347484][C-000011f1] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00002401", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 14:40:49] VERBOSE[3347484][C-000011f1] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00002401", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 14:40:49] VERBOSE[3347484][C-000011f1] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00002401", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 15:33:52] VERBOSE[3368787][C-000013d0] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000027be", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 15:33:52] VERBOSE[3368787][C-000013d0] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000027be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 15:33:52] VERBOSE[3368787][C-000013d0] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000027be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 15:33:52] VERBOSE[3368787][C-000013d0] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000027be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-05.gz:[Dec  4 15:33:52] VERBOSE[3368787][C-000013d0] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000027be", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:20] VERBOSE[3548494][C-00001760] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00002eb0", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:20] VERBOSE[3548494][C-00001760] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00002eb0", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:20] VERBOSE[3548494][C-00001760] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00002eb0", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:20] VERBOSE[3548494][C-00001760] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00002eb0", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:20] VERBOSE[3548494][C-00001760] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00002eb0", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:33] VERBOSE[3548494][C-00001760] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00002eb0", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:33] VERBOSE[3548494][C-00001760] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00002eb0", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-06.gz:[Dec  5 09:29:33] VERBOSE[3548494][C-00001760] file.c: <PJSIP/SipService4-00002eb0> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:18] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00003b9a", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:18] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00003b9a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:18] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00003b9a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:18] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00003b9a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:18] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00003b9a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:34] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00003b9a", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:34] VERBOSE[3746024][C-00001dfa] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00003b9a", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-08.gz:[Dec  7 10:10:34] VERBOSE[3746024][C-00001dfa] file.c: <PJSIP/SipService4-00003b9a> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:24:23] VERBOSE[4092067][C-00003b90] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000076c9", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:24:23] VERBOSE[4092067][C-00003b90] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000076c9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:24:23] VERBOSE[4092067][C-00003b90] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000076c9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:24:23] VERBOSE[4092067][C-00003b90] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000076c9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:24:23] VERBOSE[4092067][C-00003b90] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000076c9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:34:51] VERBOSE[4097723][C-00003c16] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000077d2", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:34:51] VERBOSE[4097723][C-00003c16] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000077d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:34:51] VERBOSE[4097723][C-00003c16] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000077d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:34:51] VERBOSE[4097723][C-00003c16] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000077d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:34:51] VERBOSE[4097723][C-00003c16] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000077d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:35:07] VERBOSE[4097723][C-00003c16] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-000077d2", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:35:07] VERBOSE[4097723][C-00003c16] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-000077d2", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:35:07] VERBOSE[4097723][C-00003c16] file.c: <PJSIP/SipService4-000077d2> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:51:45] VERBOSE[4105935][C-00003ce9] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService3-00007973", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:51:45] VERBOSE[4105935][C-00003ce9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00007973", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-09.gz:[Dec  8 08:51:45] VERBOSE[4105935][C-00003ce9] file.c: <PJSIP/SipService3-00007973> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 07:53:53] VERBOSE[268877][C-00005b0b] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000b5b9", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 07:53:53] VERBOSE[268877][C-00005b0b] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000b5b9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 07:53:53] VERBOSE[268877][C-00005b0b] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000b5b9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 07:53:53] VERBOSE[268877][C-00005b0b] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000b5b9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 07:53:53] VERBOSE[268877][C-00005b0b] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000b5b9", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:17:01] VERBOSE[277737][C-00005bf8] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-0000b793", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:17:01] VERBOSE[277737][C-00005bf8] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000b793", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:17:01] VERBOSE[277737][C-00005bf8] file.c: <PJSIP/SipService4-0000b793> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:43:03] VERBOSE[293955][C-00005d7b] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000ba95", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:43:03] VERBOSE[293955][C-00005d7b] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000ba95", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:43:03] VERBOSE[293955][C-00005d7b] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000ba95", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:43:03] VERBOSE[293955][C-00005d7b] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000ba95", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 08:43:03] VERBOSE[293955][C-00005d7b] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000ba95", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:19] VERBOSE[307335][C-00005ed9] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000bd4f", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:19] VERBOSE[307335][C-00005ed9] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000bd4f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:19] VERBOSE[307335][C-00005ed9] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000bd4f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:19] VERBOSE[307335][C-00005ed9] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000bd4f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:19] VERBOSE[307335][C-00005ed9] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000bd4f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:30] VERBOSE[307335][C-00005ed9] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-0000bd4f", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:30] VERBOSE[307335][C-00005ed9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-0000bd4f", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:09:30] VERBOSE[307335][C-00005ed9] file.c: <PJSIP/SipService4-0000bd4f> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:46:55] VERBOSE[328889][C-000060d7] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000c152", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:46:55] VERBOSE[328889][C-000060d7] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000c152", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:46:55] VERBOSE[328889][C-000060d7] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000c152", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:46:55] VERBOSE[328889][C-000060d7] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000c152", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 09:46:55] VERBOSE[328889][C-000060d7] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000c152", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 16:16:58] VERBOSE[544314][C-00007502] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000e9f5", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 16:16:58] VERBOSE[544314][C-00007502] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000e9f5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 16:16:58] VERBOSE[544314][C-00007502] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000e9f5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 16:16:58] VERBOSE[544314][C-00007502] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000e9f5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 16:16:58] VERBOSE[544314][C-00007502] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000e9f5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 17:52:53] VERBOSE[581170][C-00007874] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000f0d2", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 17:52:53] VERBOSE[581170][C-00007874] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000f0d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 17:52:53] VERBOSE[581170][C-00007874] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000f0d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 17:52:53] VERBOSE[581170][C-00007874] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000f0d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-10.gz:[Dec  9 17:52:53] VERBOSE[581170][C-00007874] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000f0d2", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:32] VERBOSE[21514][C-0000004d] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000091", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:32] VERBOSE[21514][C-0000004d] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000091", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:32] VERBOSE[21514][C-0000004d] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000091", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:32] VERBOSE[21514][C-0000004d] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000091", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:32] VERBOSE[21514][C-0000004d] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000091", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:40] VERBOSE[21514][C-0000004d] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00000091", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:40] VERBOSE[21514][C-0000004d] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00000091", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 07:46:40] VERBOSE[21514][C-0000004d] file.c: <PJSIP/SipService4-00000091> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:49] VERBOSE[32054][C-00000145] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00000281", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:49] VERBOSE[32054][C-00000145] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00000281", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:49] VERBOSE[32054][C-00000145] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00000281", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:49] VERBOSE[32054][C-00000145] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00000281", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:49] VERBOSE[32054][C-00000145] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00000281", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:56] VERBOSE[32054][C-00000145] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService3-00000281", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:56] VERBOSE[32054][C-00000145] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService3-00000281", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:17:56] VERBOSE[32054][C-00000145] file.c: <PJSIP/SipService3-00000281> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:45:45] VERBOSE[45794][C-000002a3] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000538", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:45:45] VERBOSE[45794][C-000002a3] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000538", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:45:45] VERBOSE[45794][C-000002a3] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000538", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:45:45] VERBOSE[45794][C-000002a3] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000538", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 08:45:45] VERBOSE[45794][C-000002a3] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000538", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:05:47] VERBOSE[57121][C-000003c8] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000779", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:05:47] VERBOSE[57121][C-000003c8] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000779", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:05:47] VERBOSE[57121][C-000003c8] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000779", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:05:47] VERBOSE[57121][C-000003c8] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000779", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:05:47] VERBOSE[57121][C-000003c8] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000779", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:22:01] VERBOSE[67340][C-000004ce] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000097f", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:22:01] VERBOSE[67340][C-000004ce] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000097f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:22:01] VERBOSE[67340][C-000004ce] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000097f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:22:01] VERBOSE[67340][C-000004ce] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000097f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 09:22:01] VERBOSE[67340][C-000004ce] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000097f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:10] VERBOSE[99369][C-00000802] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00000fe5", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:10] VERBOSE[99369][C-00000802] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00000fe5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:10] VERBOSE[99369][C-00000802] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00000fe5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:10] VERBOSE[99369][C-00000802] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00000fe5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:10] VERBOSE[99369][C-00000802] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00000fe5", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:18] VERBOSE[99369][C-00000802] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00000fe5", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:18] VERBOSE[99369][C-00000802] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00000fe5", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 10:11:18] VERBOSE[99369][C-00000802] file.c: <PJSIP/SipService4-00000fe5> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 11:41:41] VERBOSE[154061][C-00000d56] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00001aba", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 11:41:41] VERBOSE[154061][C-00000d56] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00001aba", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 11:41:41] VERBOSE[154061][C-00000d56] file.c: <PJSIP/SipService4-00001aba> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 12:59:20] VERBOSE[191574][C-000010b5] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00002177", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 12:59:20] VERBOSE[191574][C-000010b5] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00002177", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 12:59:20] VERBOSE[191574][C-000010b5] file.c: <PJSIP/SipService4-00002177> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 14:29:13] VERBOSE[245144][C-000015c9] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00002bae", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 14:29:13] VERBOSE[245144][C-000015c9] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00002bae", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 14:29:13] VERBOSE[245144][C-000015c9] file.c: <PJSIP/SipService4-00002bae> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:07] VERBOSE[293847][C-00001a0a] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00003420", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:07] VERBOSE[293847][C-00001a0a] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00003420", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:07] VERBOSE[293847][C-00001a0a] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00003420", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:07] VERBOSE[293847][C-00001a0a] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00003420", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:07] VERBOSE[293847][C-00001a0a] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00003420", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:18] VERBOSE[293847][C-00001a0a] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00003420", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:18] VERBOSE[293847][C-00001a0a] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00003420", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 16:18:18] VERBOSE[293847][C-00001a0a] file.c: <PJSIP/SipService4-00003420> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 17:02:35] VERBOSE[308550][C-00001b68] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000036d1", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 17:02:35] VERBOSE[308550][C-00001b68] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000036d1", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 17:02:35] VERBOSE[308550][C-00001b68] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000036d1", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 17:02:35] VERBOSE[308550][C-00001b68] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000036d1", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-11.gz:[Dec 10 17:02:35] VERBOSE[308550][C-00001b68] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000036d1", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:19] VERBOSE[356586][C-00001cd1] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00003973", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:19] VERBOSE[356586][C-00001cd1] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00003973", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:19] VERBOSE[356586][C-00001cd1] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00003973", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:19] VERBOSE[356586][C-00001cd1] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00003973", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:19] VERBOSE[356586][C-00001cd1] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00003973", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:26] VERBOSE[356586][C-00001cd1] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00003973", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:26] VERBOSE[356586][C-00001cd1] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00003973", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 04:21:26] VERBOSE[356586][C-00001cd1] file.c: <PJSIP/SipService4-00003973> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 08:14:02] VERBOSE[374931][C-00001ddf] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService3-00003b90", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 08:14:02] VERBOSE[374931][C-00001ddf] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService3-00003b90", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 08:14:02] VERBOSE[374931][C-00001ddf] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService3-00003b90", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 08:14:02] VERBOSE[374931][C-00001ddf] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService3-00003b90", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 08:14:02] VERBOSE[374931][C-00001ddf] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService3-00003b90", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:42] VERBOSE[395722][C-00001fc4] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00003f50", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:42] VERBOSE[395722][C-00001fc4] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00003f50", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:42] VERBOSE[395722][C-00001fc4] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00003f50", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:42] VERBOSE[395722][C-00001fc4] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00003f50", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:42] VERBOSE[395722][C-00001fc4] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00003f50", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:50] VERBOSE[395722][C-00001fc4] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00003f50", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:50] VERBOSE[395722][C-00001fc4] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00003f50", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 09:00:50] VERBOSE[395722][C-00001fc4] file.c: <PJSIP/SipService4-00003f50> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:54:50] VERBOSE[484212][C-0000287f] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000050d6", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:54:50] VERBOSE[484212][C-0000287f] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000050d6", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:54:50] VERBOSE[484212][C-0000287f] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000050d6", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:54:50] VERBOSE[484212][C-0000287f] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000050d6", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:54:50] VERBOSE[484212][C-0000287f] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000050d6", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:55:05] VERBOSE[484212][C-0000287f] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-000050d6", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:55:05] VERBOSE[484212][C-0000287f] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-000050d6", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-12.gz:[Dec 11 11:55:05] VERBOSE[484212][C-0000287f] file.c: <PJSIP/SipService4-000050d6> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:43] VERBOSE[721936][C-000035cd] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00006b17", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:43] VERBOSE[721936][C-000035cd] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00006b17", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:43] VERBOSE[721936][C-000035cd] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00006b17", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:43] VERBOSE[721936][C-000035cd] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00006b17", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:43] VERBOSE[721936][C-000035cd] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00006b17", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:59] VERBOSE[721936][C-000035cd] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00006b17", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:59] VERBOSE[721936][C-000035cd] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00006b17", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-13.gz:[Dec 12 14:04:59] VERBOSE[721936][C-000035cd] file.c: <PJSIP/SipService4-00006b17> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:10] VERBOSE[835849][C-0000366b] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00006c2b", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:10] VERBOSE[835849][C-0000366b] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00006c2b", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:10] VERBOSE[835849][C-0000366b] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00006c2b", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:10] VERBOSE[835849][C-0000366b] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00006c2b", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:10] VERBOSE[835849][C-0000366b] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00006c2b", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:18] VERBOSE[835849][C-0000366b] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00006c2b", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:18] VERBOSE[835849][C-0000366b] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00006c2b", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:10:18] VERBOSE[835849][C-0000366b] file.c: <PJSIP/SipService4-00006c2b> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:17:21] VERBOSE[837271][C-0000368f] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00006c74", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:17:21] VERBOSE[837271][C-0000368f] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00006c74", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:17:21] VERBOSE[837271][C-0000368f] file.c: <PJSIP/SipService4-00006c74> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:40:54] VERBOSE[848710][C-000037ad] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00006eaa", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:40:54] VERBOSE[848710][C-000037ad] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00006eaa", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:40:54] VERBOSE[848710][C-000037ad] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00006eaa", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:40:54] VERBOSE[848710][C-000037ad] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00006eaa", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 08:40:54] VERBOSE[848710][C-000037ad] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00006eaa", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:31] VERBOSE[917971][C-00003e9a] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00007c5a", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:31] VERBOSE[917971][C-00003e9a] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00007c5a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:31] VERBOSE[917971][C-00003e9a] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00007c5a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:31] VERBOSE[917971][C-00003e9a] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00007c5a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:31] VERBOSE[917971][C-00003e9a] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00007c5a", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:47] VERBOSE[917971][C-00003e9a] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00007c5a", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:47] VERBOSE[917971][C-00003e9a] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00007c5a", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:47:47] VERBOSE[917971][C-00003e9a] file.c: <PJSIP/SipService4-00007c5a> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:03] VERBOSE[921951][C-00003f11] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00007d48", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:03] VERBOSE[921951][C-00003f11] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00007d48", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:03] VERBOSE[921951][C-00003f11] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00007d48", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:03] VERBOSE[921951][C-00003f11] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00007d48", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:03] VERBOSE[921951][C-00003f11] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00007d48", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:19] VERBOSE[921951][C-00003f11] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-00007d48", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:19] VERBOSE[921951][C-00003f11] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00007d48", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 10:53:19] VERBOSE[921951][C-00003f11] file.c: <PJSIP/SipService4-00007d48> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:45:33] VERBOSE[1020546][C-000048b6] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-00009095", "0?Gosub(VMBox,s,1(1304,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:45:33] VERBOSE[1020546][C-000048b6] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-00009095", "0?Gosub(VMBox,s,1(1304,u)):NoOp(No voicemail box for 1304@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:45:33] VERBOSE[1020546][C-000048b6] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-00009095", "0?Gosub(VMBox,s,1(1304,u)):NoOp(No voicemail box for 1304@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:45:33] VERBOSE[1020546][C-000048b6] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-00009095", "0?Gosub(VMBox,s,1(1304,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:45:33] VERBOSE[1020546][C-000048b6] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-00009095", "0?Gosub(VMBox,s,1(1304,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:46:11] VERBOSE[1020854][C-000048bf] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000090a7", "0?Gosub(VMBox,s,1(6214,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:46:11] VERBOSE[1020854][C-000048bf] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000090a7", "0?Gosub(VMBox,s,1(6214,u)):NoOp(No voicemail box for 6214@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:46:11] VERBOSE[1020854][C-000048bf] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000090a7", "0?Gosub(VMBox,s,1(6214,u)):NoOp(No voicemail box for 6214@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:46:11] VERBOSE[1020854][C-000048bf] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000090a7", "0?Gosub(VMBox,s,1(6214,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:46:11] VERBOSE[1020854][C-000048bf] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000090a7", "0?Gosub(VMBox,s,1(6214,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:48:41] VERBOSE[1020546][C-000048b6] pbx.c: Executing [INT@from-internal:14] GotoIf("PJSIP/SipService4-00009095", "1?:vmbox") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:05] VERBOSE[1020546][C-000048b6] pbx.c: Executing [INT@from-internal:16] Gosub("PJSIP/SipService4-00009095", "VMBox,s,1(1304,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:05] VERBOSE[1020546][C-000048b6] pbx.c: Executing [s@VMBox:1] GotoIf("PJSIP/SipService4-00009095", "1?default,1") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:05] VERBOSE[1020546][C-000048b6] pbx_builtins.c: Goto (VMBox,default,1)
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:05] VERBOSE[1020546][C-000048b6] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-00009095", "1304@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:05] VERBOSE[1020546][C-000048b6] file.c: <PJSIP/SipService4-00009095> Playing '/var/spool/asterisk/voicemail/default/1304/unavail.ulaw' (language 'en')
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:30] VERBOSE[1020546][C-000048b6] app_voicemail.c: Recording the message
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:48] VERBOSE[1020546][C-000048b6] pbx.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService4-00009095'
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 13:49:48] VERBOSE[1020546][C-000048b6] app_stack.c: Spawn extension (VMBox, default, 1) exited non-zero on 'PJSIP/SipService4-00009095'
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:49:00] VERBOSE[1058837][C-00004c34] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-0000978f", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:49:00] VERBOSE[1058837][C-00004c34] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-0000978f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:49:00] VERBOSE[1058837][C-00004c34] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-0000978f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:49:00] VERBOSE[1058837][C-00004c34] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-0000978f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:49:00] VERBOSE[1058837][C-00004c34] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-0000978f", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:50:59] VERBOSE[1060297][C-00004c48] pbx.c: Executing [going@directdial:2] ExecIf("PJSIP/SipService4-000097b8", "0?Gosub(VMBox,s,1(1020,u):NoOp()") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:50:59] VERBOSE[1060297][C-00004c48] pbx.c: Executing [going@directdial:3] ExecIf("PJSIP/SipService4-000097b8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:50:59] VERBOSE[1060297][C-00004c48] pbx.c: Executing [going@directdial:4] ExecIf("PJSIP/SipService4-000097b8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(No voicemail box for 1020@non-default)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:50:59] VERBOSE[1060297][C-00004c48] pbx.c: Executing [going@directdial:5] ExecIf("PJSIP/SipService4-000097b8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:50:59] VERBOSE[1060297][C-00004c48] pbx.c: Executing [going@directdial:6] ExecIf("PJSIP/SipService4-000097b8", "0?Gosub(VMBox,s,1(1020,u)):NoOp(Not checking voicemail)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:51:09] VERBOSE[1060297][C-00004c48] pbx.c: Executing [1@AGENTBUSY:2] Gosub("PJSIP/SipService4-000097b8", "VMBox,s,1(1020,u)") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:51:09] VERBOSE[1060297][C-00004c48] pbx.c: Executing [default@VMBox:1] VoiceMail("PJSIP/SipService4-000097b8", "1020@default,u") in new stack
+/var/log/asterisk/messages.log-2026-12-15.gz:[Dec 14 14:51:09] VERBOSE[1060297][C-00004c48] file.c: <PJSIP/SipService4-000097b8> Playing '/var/spool/asterisk/voicemail/default/1020/unavail.ulaw' (language 'en')
+superct@tvt-dm-ct:~$
