@@ -1,3 +1,7 @@
+s(){ ss -Htni state established '( sport = :5038 or sport = :5039 )' | paste - - | awk '{r=0; for(i=1;i<=NF;i++) if($i ~ /^bytes_received:/){split($i,a,":"); r=a[2]} print $4, r}' | sort; }; s >/tmp/ami1; sleep 15; s >/tmp/ami2; join /tmp/ami1 /tmp/ami2 | awk '{print $3-$2, $1}' | sort -rn | head -40
+
+
+
 [ClientName-lookup]
 ; ClientName-lookup: if the caller ID (last 10 digits) is a client phone in dm.cltphon,
 ; sets NOLOOKUP=1 and CALLERID(name) to the client name.
